@@ -15,6 +15,5 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.js'],
     restoreMocks: true,
-    exclude: ['**/node_modules/**', '**/dist/**', 'e2e/**'],
   },
 })
