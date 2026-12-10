@@ -34,6 +34,8 @@ services:
       - REGISTRATION_JWT_ISSUER=CmRegistrationService
       - REGISTRATION_JWT_AUDIENCE=CmRegistrationClients
       - SIMULATE_VEHICLES=true
+      - SIMULATE_VEHICLES_COUNT=8
+      - SIMULATE_TICK_INTERVAL=10s
       - STAFF_HR_SERVICE_URL=https://cmes-staffhr-api-gtofz7g3n2z56.azurewebsites.net
       - BUDGET_SERVICE_URL=https://financeapi20261125000202-g9ctbdc4axdscbet.westus-01.azurewebsites.net
     depends_on:
